@@ -1141,7 +1141,6 @@ vendor/lib64/libmtksysutils.so
 vendor/lib64/librcs_interface.so
 vendor/lib64/librcs_volte_core.so
 vendor/lib64/vendor.mediatek.hardware.clientapi@1.0.so
-vendor/lib64/vendor.mediatek.hardware.lbs@1.0.so
 vendor/lib64/vendor.mediatek.hardware.mtkradioex.ims-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.mtkradioex.rcs-V1-ndk.so
 vendor/lib64/vendor.mediatek.hardware.rcs@2.0.so
@@ -1219,7 +1218,6 @@ vendor/etc/init/netdagent.rc
 vendor/etc/init/tetheroffloadservice.rc
 vendor/lib64/libforkexecwrap.so
 vendor/lib64/libifcutils_mtk.so
-vendor/lib64/vendor.mediatek.hardware.netdagent@1.0.so
 
 # Thermal
 vendor/etc/thermal/disable_skin_control.conf
