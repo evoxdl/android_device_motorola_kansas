@@ -37,6 +37,7 @@ genfscon sysfs /devices/platform/11e02000.i2c/i2c-6/6-005a/leds/vibrator/activat
 genfscon sysfs /devices/platform/11e02000.i2c/i2c-6/6-005a/leds/vibrator/state u:object_r:vendor_sysfs_vibrator:s0
 
 # Wakeup (https://lkml.org/lkml/2019/8/6/1275)
+<<<<<<< HEAD
 genfscon sysfs /devices/platform/charger/power_supply/mtk-slv-hvdiv-chg/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/11b21000.i2c/i2c-5/5-006a/power_supply/primary_chg/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/10001000.consys/wakeup u:object_r:sysfs_wakeup:s0
@@ -79,3 +80,12 @@ genfscon sysfs /devices/platform/soc/11ed0000.i2c/i2c-0/0-006a/power_supply/cp-s
 genfscon sysfs /devices/platform/charger/power_supply/mtk-mst-hvdiv-chg/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/1c804000.spmi/spmi-0/0-04/mt6377-gauge/power_supply/battery/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/1c804000.spmi/spmi-0/0-04/mt6377-gauge/power_supply/mtk-gauge/wakeup u:object_r:sysfs_wakeup:s0
+=======
+genfscon sysfs /devices/platform/11004000.i2c/i2c-7/7-000b/power_supply/primary_chg/wakeup                                             u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11004000.i2c/i2c-7/7-000b/wakeup                                                                      u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1100a000.spi0/spi_master/spi0/spi0.0/wakeup                                                           u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1100d000.i2c/i2c-6/6-004a/tcpc/type_c_port0/wakeup                                                    u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1100d000.i2c/i2c-6/6-004a/wakeup                                                                      u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1100f000.i2c/i2c-3/3-0029/wakeup                                                                      u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/11012000.spi2/spi_master/spi2/spi2.0/omnivision_tcm.0/wakeup                                          u:object_r:sysfs_wakeup:s0
+>>>>>>> 81aeb5f (mt6768-common: Move sysfs wakeup paths to common sepolicy)
