@@ -305,7 +305,8 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/mediatek/hidl/mtkpower/1.2/default \
     hardware/mediatek/libaedv \
     hardware/mediatek/libion_mtk \
-    hardware/mediatek/libmtkperf_client
+    hardware/mediatek/libmtkperf_client \
+    hardware/mediatek/wlan/wifi_hal
 
 # USB
 $(call soong_config_set_bool,android_hardware_mediatek_usb,audio_accessory_supported,true)
@@ -347,8 +348,9 @@ PRODUCT_PACKAGES += \
     hostapd \
     wpa_supplicant
 
+
 PRODUCT_PACKAGES += \
-    libwifi-hal-wrapper
+    wpa_supplicant.conf
 
 PRODUCT_COPY_FILES += \
     $(call find-copy-subdir-files,*,$(DEVICE_PATH)/configs/wifi/,$(TARGET_COPY_OUT_VENDOR)/etc/wifi) \
